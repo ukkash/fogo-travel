@@ -1,0 +1,33 @@
+*{
+    box-sizing: border-box;
+}
+.container{
+    background-color: white;
+    color: black;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    text-align: center;
+    justify-content: center;
+    line-height: 1.5rem;
+}
+.card-img{
+    width: 200px;
+}
+.tour{
+    margin: 0;
+    padding: 5px;
+    background-color: black;
+    color: white;
+    text-align: center;
+    /* justify-content: center; */
+}
+.contact{
+    display: flex;
+    justify-content: space-between;
+}
+.icons{
+    margin: 10px;
+    padding: 20px;
+    width: 100%;
+    text-align: center;
+    justify-content:space-between;
+}
